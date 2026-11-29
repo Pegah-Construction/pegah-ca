@@ -10,7 +10,7 @@ import { getStorageUrl } from "@/lib/storage-url";
 import { movePhoto, savePhotoOrder } from "@/lib/photo-order";
 
 const CATEGORIES = ["", "ICI", "Residential"];
-const PURPOSE_TYPES = ["", "Education", "Emergency Services", "Retail", "Recreation", "Transportation", "Other"];
+const PURPOSE_TYPES = ["", "Education", "Emergency Services", "Retail", "Recreation", "Transportation", "Maintenance Yard", "Storage", "Other"];
 const CONSTRUCTION_TYPES = ["", "New Construction", "Renovation", "Retrofit", "Restoration", "Interior Fit-out", "Addition", "Demolition"];
 const CONTRACT_TYPES = ["", "General Contracting", "Construction Management", "Prime Contractor", "Design-Build", "Cost-Plus", "Project Management", "Private"];
 

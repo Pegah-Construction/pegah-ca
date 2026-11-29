@@ -91,7 +91,7 @@ inquiries, about / team, health & safety, services, users & roles, settings.
 projects are grouped into two **categories**: **ICI** and **Residential**. **ICI** stands for
 **Institutional, Commercial & Industrial** — it covers every non-residential project. ICI projects
 can also carry a **purpose type** (education, emergency services, retail, recreation,
-transportation, other), which is what shows on the little badge on each project card.
+transportation, maintenance yard, storage, other), which is what shows on the little badge on each project card.
 
 ### add a project
 1. click **+ new project**.
